@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- main style -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- media style -->
+    <link rel="stylesheet" href="css/media.css" />
+</head>
+
+<body>
+
+
+    <main>
+        <div class="container">
+            <form class="bg-danger p-3 m-5 rounded-4" action="">
+                <div class="row">
+                    <div class="inner col-12 d-flex flex-column justify-content-center">
+                        <div class="mb-3 ">
+                            <label for="name" class="form-label fw-bolder ">Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="Price" class="form-label fw-bolder">Price</label>
+                            <input type="number" class="form-control" id="Price" placeholder="Price">
+                        </div>
+                    </div>
+                    <div class="inner col-12 d-flex flex-column justify-content-center">
+                        <div class="mb-3 ">
+                            <label for="category" class="form-label fw-bolder fw-bolder">category</label>
+                            <input type="text" class="form-control" id="category" placeholder="category">
+                        </div>
+                        <div class="mb-3">
+                            <label for="description" class="form-label fw-bolder">description</label>
+                            <input type="text" class="form-control" id="description" placeholder="description">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="product-picture" class="form-label fw-bolder">Default file input example</label>
+                        <input class="form-control" type="file" id="product-picture">
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <button type="button" id="add-product" class="btn btn-primary">ADD Product</button>
+                    <button type="button" id="display" class="btn btn-dark">display</button>
+                </div>
+
+            </form>
+            <div class="divider border-4 border border-secondary-subtle"></div>
+            <div class="search-section bg-success text-white rounded-4 p-3 fw-bolder fs-4 m-3 ">
+                <div class="mb-3">
+                    <label for="search" class="form-label">Search</label>
+                    <input type="text" class="form-control" id="search">
+                </div>
+            </div>
+
+            <div class="display my-3">
+                <div class="row g-2" id="Product-container">
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+    <!-- Bootstrap js -->
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
